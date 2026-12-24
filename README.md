@@ -1,59 +1,149 @@
-<h1 align="center">Hi 👋, I'm Kanchan Kushwaha</h1>
-<h3 align="center">A passionate Software Engineer from India</h3>
 
-<img align= "right" alt="coding" width="400" src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif">
+<!-- ================= HEADER ================= -->
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=kanchankushwaha71&label=Profile%20views&color=0e75b6&style=flat" alt="kanchankushwaha71" /> </p>
+<div align="center">
 
-- 📫 How to reach me **kanchan.rrgi@gmail.com**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:4B0082,100:00C9FF&height=200&section=header&text=Kanchan%20Kushwaha&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20MERN%20Developer&descAlignY=60&descSize=20" width="100%" />
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/ankush-verma-278462290/overlay/about-this-profile/?lipi=urn%3ali%3apage%3ad_flagship3_profile_view_base%3baousku9otsgarekutmaxvg%3d%3d" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/ankush-verma-278462290/overlay/about-this-profile/?lipi=urn%3ali%3apage%3ad_flagship3_profile_view_base%3baousku9otsgarekutmaxvg%3d%3d" height="30" width="40" /></a>
-<a href="https://instagram.com/ankush_patel_014" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="ankush_patel_014" height="30" width="40" /></a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Full+Stack+MERN+Developer;Building+Modern+Web+Applications;React+%7C+Node.js+%7C+Express+%7C+MongoDB;Code.+Learn.+Build.+Repeat." />
+
+</div>
+
+---
+
+## 👩‍💻 About Me
+
+Hello! I'm **Kanchan Kushwaha**, a passionate Full Stack Developer interested in building modern, responsive and scalable web applications.
+
+- 💻 Interested in Full Stack Web Development.
+- 🌱 Currently improving my MERN Stack skills.
+- ⚡ Exploring React.js, Node.js and Express.js.
+- 🎯 Focused on writing clean and maintainable code.
+- 🚀 Always learning and building new projects.
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,bootstrap" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">  
-  <a href="https://www.java.com" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.oracle.com/database/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> 
-  </a> 
-  <a href="https://spring.io/projects/spring-boot" target="_blank" rel="noreferrer"> 
-    <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring-boot" width="40" height="40"/> 
-  </a>
-  <a href="https://hibernate.org/" target="_blank" rel="noreferrer"> 
-    <img src="https://www.vectorlogo.zone/logos/hibernate/hibernate-icon.svg" alt="hibernate" width="40" height="40"/> 
-  </a>
-  <a href="https://spring.io/projects/spring-data-jpa" target="_blank" rel="noreferrer"> 
-    <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="jpa" width="40" height="40"/> 
-  </a>
-  <!-- Fixed Microservices icon - using cloud icon as alternative -->
-  <a href="https://spring.io/projects/spring-cloud" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cloud/cloud-original.svg" alt="microservices" width="40" height="40"/> 
-  </a>
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> 
-  </a>
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> 
-  </a>
-  <a href="https://maven.apache.org/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/maven/maven-original.svg" alt="maven" width="40" height="40"/> 
-  </a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> 
-  </a>
-  <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> 
-    <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="sql-server" width="40" height="40"/> 
-  </a>
+### Backend Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express" />
 </p>
 
-<!-- Fixed GitHub Stats - add these parameters -->
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=ankush-verma014&show_icons=true&locale=en&layout=compact&theme=radical" alt="ankush-verma014" /></p>
+### Database
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=ankush-verma014&show_icons=true&locale=en&theme=radical" alt="ankush-verma014" /></p>
+<p>
+<img src="https://skillicons.dev/icons?i=mongodb" />
+</p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=ankush-verma014&theme=radical" alt="ankush-verma014" /></p>
+### Tools & Platforms
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+<!-- Replace the project details and links with your actual projects -->
+
+<table>
+<tr>
+<td width="50%">
+
+### 🔹 Project 1 – [Your MERN Project]
+
+A full-stack web application built using the MERN stack.
+
+**Technologies:**
+- React.js
+- Node.js
+- Express.js
+- MongoDB
+
+[GitHub Repository](YOUR_PROJECT_GITHUB_LINK)
+
+</td>
+<td width="50%">
+
+### 🔹 Project 2 – [Your React Project]
+
+A responsive frontend application with modern UI and reusable components.
+
+**Technologies:**
+- React.js
+- JavaScript
+- CSS
+- Bootstrap / Tailwind CSS
+
+[GitHub Repository](YOUR_PROJECT_GITHUB_LINK)
+
+</td>
+</tr>
+</table>
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=kanchankushwaha71&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img width="49%" src="https://streak-stats.demolab.com?user=kanchankushwaha71&theme=tokyonight&hide_border=true" />
+
+<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kanchankushwaha71&layout=compact&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🐍 Contribution Graph
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/kanchankushwaha71/kanchankushwaha71/output/snake.svg" alt="Contribution Snake Animation" width="100%" />
+
+</div>
+
+---
+
+## 🌐 Connect With Me
+
+<div align="center">
+
+<a href="https://linkedin.com/in/kanchankushwaha">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="https://mastodon.social/@Kanchan%20kushwaha">
+<img src="https://img.shields.io/badge/Mastodon-Follow-6364FF?style=for-the-badge&logo=mastodon&logoColor=white" />
+</a>
+
+<a href="mailto:kanchankushwaha010@okhdfcbank">
+<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### 💜 Thanks for visiting my profile!
+
+**"Code. Create. Innovate. Repeat."**
+
+<img src="https://komarev.com/ghpvc/?username=kanchankushwaha71&label=Profile%20Views&color=blueviolet&style=for-the-badge" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,50:4B0082,100:090979&height=100&section=footer" width="100%" />
+
+</div>
