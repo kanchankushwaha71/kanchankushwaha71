@@ -11,14 +11,13 @@
 
 ## 👩‍💻 About Me
 
-```js
-const kanchan = {
-  role: "Full Stack MERN Developer",
-  stack: ["MongoDB", "Express.js", "React.js", "Node.js"],
-  learning: "Advanced MERN",
-  goal: "Clean and maintainable code",
-};
-```
+Hello! I'm **Kanchan Kushwaha**, a passionate Full Stack Developer interested in building modern, responsive and scalable web applications.
+
+- 💻 Interested in Full Stack Web Development.
+- 🌱 Currently improving my MERN Stack skills.
+- ⚡ Exploring React.js, Node.js and Express.js.
+- 🎯 Focused on writing clean and maintainable code.
+- 🚀 Always learning and building new projects.
 
 ---
 
@@ -45,7 +44,7 @@ const kanchan = {
 <td width="50%" valign="top">
 
 <!-- 👇 PROJECT 1 KA NAAM: [Project Name 1] ki jagah likhein -->
-### 🔹 [Project Name 1]
+### 🔹 [Epic-Esports– Online Gaming Tournament Platform]
 
 <!-- 👇 Project 1 kya karta hai, ek line mein -->
 A full-stack web application built using the MERN stack.
@@ -60,7 +59,7 @@ A full-stack web application built using the MERN stack.
 <td width="50%" valign="top">
 
 <!-- 👇 PROJECT 2 KA NAAM -->
-### 🔹 [Project Name 2]
+### 🔹 [GitHub Analyzer– Developer Profile Analysis Tool]
 
 <!-- 👇 Project 2 ka description -->
 A responsive frontend application with modern UI and reusable components.
@@ -89,14 +88,6 @@ A responsive frontend application with modern UI and reusable components.
 
 ---
 
-## 📈 Activity Graph
-
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kanchankushwaha71&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Activity graph" />
-</div>
-
----
-
 ## 🐍 Contribution Graph
 
 <!-- Ye tabhi dikhega jab .github/workflows/snake.yml ek baar successfully chal jaye -->
@@ -114,12 +105,12 @@ A responsive frontend application with modern UI and reusable components.
 <div align="center">
 
 <!-- 👇 Check karein ki ye aapka sahi LinkedIn URL hai -->
-<a href="https://linkedin.com/in/kanchankushwaha">
+<a href="https://www.linkedin.com/in/kanchan-kushwaha-671571261">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 
 <!-- 👇 YOUR_EMAIL@gmail.com ki jagah apna asli email -->
-<a href="mailto:YOUR_EMAIL@gmail.com">
+<a href="mailto:kanchan.rrgi@gmail.com">
 <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 
