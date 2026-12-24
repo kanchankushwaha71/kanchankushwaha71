@@ -44,7 +44,7 @@ Hello! I'm **Kanchan Kushwaha**, a passionate Full Stack Developer interested in
 <td width="50%" valign="top">
 
 <!-- 👇 PROJECT 1 KA NAAM: [Project Name 1] ki jagah likhein -->
-### 🔹 [Epic-Esports– Online Gaming Tournament Platform]
+### 🔹 Epic-Esports– Online Gaming Tournament Platform
 
 <!-- 👇 Project 1 kya karta hai, ek line mein -->
 A full-stack web application built using the MERN stack.
@@ -59,7 +59,7 @@ A full-stack web application built using the MERN stack.
 <td width="50%" valign="top">
 
 <!-- 👇 PROJECT 2 KA NAAM -->
-### 🔹 [GitHub Analyzer– Developer Profile Analysis Tool]
+### 🔹 GitHub Analyzer– Developer Profile Analysis Tool
 
 <!-- 👇 Project 2 ka description -->
 A responsive frontend application with modern UI and reusable components.
