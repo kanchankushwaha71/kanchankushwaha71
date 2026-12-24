@@ -1,11 +1,9 @@
-
 <!-- ================= HEADER ================= -->
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:4B0082,100:00C9FF&height=200&section=header&text=Kanchan%20Kushwaha&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20MERN%20Developer&descAlignY=60&descSize=20" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Full+Stack+MERN+Developer;Building+Modern+Web+Applications;React+%7C+Node.js+%7C+Express+%7C+MongoDB;Code.+Learn.+Build.+Repeat." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Full+Stack+MERN+Developer;Building+Modern+Web+Applications;React+%7C+Node.js+%7C+Express+%7C+MongoDB;Code.+Learn.+Build.+Repeat." alt="Typing animation" />
 
 </div>
 
@@ -26,65 +24,51 @@ Hello! I'm **Kanchan Kushwaha**, a passionate Full Stack Developer interested in
 ## 🛠️ Tech Stack
 
 ### Frontend Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,bootstrap" />
-</p>
+<p><img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,bootstrap" alt="Frontend" /></p>
 
 ### Backend Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express" />
-</p>
+<p><img src="https://skillicons.dev/icons?i=nodejs,express" alt="Backend" /></p>
 
 ### Database
-
-<p>
-<img src="https://skillicons.dev/icons?i=mongodb" />
-</p>
+<p><img src="https://skillicons.dev/icons?i=mongodb" alt="Database" /></p>
 
 ### Tools & Platforms
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
-</p>
+<p><img src="https://skillicons.dev/icons?i=git,github,vscode,postman" alt="Tools" /></p>
 
 ---
 
 ## 🚀 Featured Projects
 
-<!-- Replace the project details and links with your actual projects -->
-
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🔹 Project 1 – [Your MERN Project]
+<!-- 👇 PROJECT 1 KA NAAM: [Project Name 1] ki jagah likhein -->
+### 🔹 [Project Name 1]
 
+<!-- 👇 Project 1 kya karta hai, ek line mein -->
 A full-stack web application built using the MERN stack.
 
-**Technologies:**
-- React.js
-- Node.js
-- Express.js
-- MongoDB
+**Tech:** React.js, Node.js, Express.js, MongoDB
 
-[GitHub Repository](YOUR_PROJECT_GITHUB_LINK)
+<!-- 👇 YOUR_REPO_LINK_1 ki jagah Project 1 ka GitHub link -->
+<!-- 👇 YOUR_LIVE_LINK_1 ki jagah live link (nahi hai to " | Live Demo" wala hissa hata dein) -->
+[GitHub Repository](YOUR_REPO_LINK_1) | [Live Demo](YOUR_LIVE_LINK_1)
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🔹 Project 2 – [Your React Project]
+<!-- 👇 PROJECT 2 KA NAAM -->
+### 🔹 [Project Name 2]
 
+<!-- 👇 Project 2 ka description -->
 A responsive frontend application with modern UI and reusable components.
 
-**Technologies:**
-- React.js
-- JavaScript
-- CSS
-- Bootstrap / Tailwind CSS
+<!-- 👇 Jo technologies sach mein use ki hain wahi likhein -->
+**Tech:** React.js, JavaScript, CSS, Tailwind CSS
 
-[GitHub Repository](YOUR_PROJECT_GITHUB_LINK)
+<!-- 👇 Project 2 ke links -->
+[GitHub Repository](YOUR_REPO_LINK_2) | [Live Demo](YOUR_LIVE_LINK_2)
 
 </td>
 </tr>
@@ -96,11 +80,9 @@ A responsive frontend application with modern UI and reusable components.
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=kanchankushwaha71&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img width="49%" src="https://streak-stats.demolab.com?user=kanchankushwaha71&theme=tokyonight&hide_border=true" />
-
-<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kanchankushwaha71&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=kanchankushwaha71&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+<img width="49%" src="https://streak-stats.demolab.com?user=kanchankushwaha71&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+<img width="45%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=kanchankushwaha71&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 
 </div>
 
@@ -108,10 +90,12 @@ A responsive frontend application with modern UI and reusable components.
 
 ## 🐍 Contribution Graph
 
+<!-- Ye tabhi dikhega jab .github/workflows/snake.yml ek baar successfully chal jaye -->
 <div align="center">
-
-<img src="https://raw.githubusercontent.com/kanchankushwaha71/kanchankushwaha71/output/snake.svg" alt="Contribution Snake Animation" width="100%" />
-
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kanchankushwaha71/kanchankushwaha71/output/snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/kanchankushwaha71/kanchankushwaha71/output/snake.svg" alt="Contribution snake animation" width="100%" />
+</picture>
 </div>
 
 ---
@@ -120,17 +104,19 @@ A responsive frontend application with modern UI and reusable components.
 
 <div align="center">
 
+<!-- 👇 Check karein ki ye aapka sahi LinkedIn URL hai -->
 <a href="https://linkedin.com/in/kanchankushwaha">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 
-<a href="https://mastodon.social/@Kanchan%20kushwaha">
-<img src="https://img.shields.io/badge/Mastodon-Follow-6364FF?style=for-the-badge&logo=mastodon&logoColor=white" />
+<!-- 👇 YOUR_EMAIL@gmail.com ki jagah apna asli email -->
+<a href="mailto:YOUR_EMAIL@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 
-<a href="mailto:kanchankushwaha010@okhdfcbank">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+<!-- Mastodon account ho to is line ko comment se bahar nikaal kar sahi username daalein:
+<a href="https://mastodon.social/@YOUR_USERNAME"><img src="https://img.shields.io/badge/Mastodon-Follow-6364FF?style=for-the-badge&logo=mastodon&logoColor=white" alt="Mastodon" /></a>
+-->
 
 </div>
 
@@ -142,7 +128,7 @@ A responsive frontend application with modern UI and reusable components.
 
 **"Code. Create. Innovate. Repeat."**
 
-<img src="https://komarev.com/ghpvc/?username=kanchankushwaha71&label=Profile%20Views&color=blueviolet&style=for-the-badge" />
+<img src="https://komarev.com/ghpvc/?username=kanchankushwaha71&label=Profile%20Views&color=blueviolet&style=for-the-badge" alt="Profile views" />
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,50:4B0082,100:090979&height=100&section=footer" width="100%" />
 
