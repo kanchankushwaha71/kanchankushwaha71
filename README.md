@@ -53,7 +53,7 @@ A full-stack web application built using the MERN stack.
 
 <!-- 👇 YOUR_REPO_LINK_1 ki jagah Project 1 ka GitHub link -->
 <!-- 👇 YOUR_LIVE_LINK_1 ki jagah live link (nahi hai to " | Live Demo" wala hissa hata dein) -->
-[GitHub Repository](YOUR_REPO_LINK_1) | [Live Demo](YOUR_LIVE_LINK_1)
+[GitHub Repository](YOUR_REPO_LINK_) | [Live Demo](YOUR_LIVE_LINK_1)
 
 </td>
 <td width="50%" valign="top">
@@ -68,7 +68,7 @@ A responsive frontend application with modern UI and reusable components.
 **Tech:** React.js, JavaScript, CSS, Tailwind CSS
 
 <!-- 👇 Project 2 ke links -->
-[GitHub Repository](YOUR_REPO_LINK_2) | [Live Demo](YOUR_LIVE_LINK_2)
+[GitHub Repository](https://github.com/kanchankushwaha71/Github-Profile-Analyzer-main) | [Live Demo](YOUR_LIVE_LINK_2)
 
 </td>
 </tr>
